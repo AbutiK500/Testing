@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Savoria | Booking</title>
+    <meta charset="UTF-8">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f8f8f8;
+        }
+
+        header {
+            background-color: black;
+            color: gold;
+            padding: 20px;
+            text-align: center;
+        }
+
+        section {
+            padding: 40px;
+        }
+
+        h1, h2, h3 {
+            color: #333;
+        }
+
+        .hero {
+            background-image: url('restaurant.jpg');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+        }
+
+        .btn {
+            background-color: gold;
+            padding: 12px 25px;
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background-color: orange;
+        }
+
+        
+        .booking {
+            background-color: black;
+            color: gold;
+            text-align: center;
+        }
+
+        .booking input {
+            padding: 10px;
+            width: 250px;
+            margin: 5px;
+            border: none;
+            border-radius: 5px;
+        }
+
+        .booking button {
+            padding: 10px 20px;
+            background-color: gold;
+            border: none;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .booking button:hover {
+            background-color: orange;
+        }
+
+        
+        .contact {
+            text-align: center;
+        }
+
+        .contact input, .contact textarea {
+            padding: 10px;
+            width: 260px;
+            margin: 5px;
+            border-radius: 5px;
+            border: none;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background-color: gold;
+            border: none;
+            font-weight: bold;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .contact button:hover {
+            background-color: orange;
+        }
+
+        .hero p{
+            color: black;
+
+        }
+
+        .header h1{
+            color: gold;
+        }
+
+        .book a{
+            color: black;
+            
+        }
+
+        .book a:hover{
+                color: black;
+                background-color: gold;
+                border-radius: 5px;
+                padding: 5px 10px;
+                transition: background-color 0.3s ease, color 0.3s ease;
+
+            }
+        .booking h2{
+            color: white;
+        }
+
+        .kim {
+            text-align: center;
+            
+            
+        }
+
+        .logo img {
+            position: absolute;
+            top: 10px;
+            width: 100px;
+            height: 50px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <nav class="book">
+        <p style="text-align: right;">
+            <b><a href="index.html"> Home|</a>
+            <a href="AboutUs.html">  AboutUs|</a>
+            <a href="menu.html">   Menu|</a>
+            <a href="contact12.html">  Contact|</a> 
+            <a href="booking12.html">   Booking</a>
+        </p>
+
+
+        </nav>
+
+        <nav class="kim">
+            <center>
+                <p><u>EST. 2026. KIMBERLY</u></p>
+            </center>
+        </nav>
+
+    <header class="header">
+        <h1>SAVORIA</h1>
+        <p>Where flavor meets passion</p>
+    </header>
+
+    
+     </section>
+
+    
+    <section class="contact">
+        <h2>Contact Us</h2>
+
+        <p><b> Location:</b> Kimberley, South Africa</p>
+        <p><b> Phone:</b> +27 60 123 4567</p>
+        <p><b> Email:</b> savoria@email.com</p>
+
+        <br>
+
+        <h3>Send Us a Message</h3>
+
+        <form>
+            <p>
+                Name:<br>
+                <input type="text" required>
+            </p>
+
+            <p>
+                Email:<br>
+                <input type="email" required>
+            </p>
+
+            <p>
+                Special Requests:<br>
+                <textarea rows="5" required></textarea>
+            </p>
+
+            <br>
+
+            <button onclick="alert('Message sent successfully!')">Send Message</button>
+        </form>
+    </section>
+
+    <div class="logo">
+        <img src="savorialogoBG.png">
+    </div>
+
+    <script>
+function getLocation() {
+  if (navigator.geolocation) {
+    navigator.geolocation.getCurrentPosition(success, error);
+  } else { 
+    alert("Geolocation is not supported by this browser.");
+  }
+}
+
+function success(position) {
+  alert("Latitude: " + position.coords.latitude + 
+  "\nLongitude: " + position.coords.longitude);
+}
+
+function error() {
+  alert("Sorry, no position available.");
+}
+
+window.onload = getLocation;
+</script>
+
+</body>
+</html>

@@ -1,0 +1,189 @@
+i{
+    color: aliceblue;
+}
+
+a{
+    color: gold;
+    
+
+
+}
+
+.home-p{
+    color: aliceblue;
+}
+
+h1{
+    color: gold;
+}
+
+h1{
+
+    
+        display: flex;
+        justify-content: left; 
+        align-items: center;     
+        height: 10vh;
+        margin: 140px 0px;
+
+        font-family: archivo black, sans-serif;
+        font-optical-sizing: 100%;
+        font-weight: 900;
+        font-style: normal;
+}
+
+.index-p{
+    font-family: "Merienda", cursive;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+
+.index-p{
+    color: black;
+}
+
+
+nav {
+    flex: 1;
+    gap: 20px;
+}
+
+.kim{
+    color: gold;
+}
+
+.sim {
+  display: flex;
+  justify-content: flex-end; 
+  gap: 30px; 
+}
+
+nav a {
+  text-decoration: none;
+}
+
+h1{
+    ime-mode: 89px;
+    font-size: 25px;
+    text-align:left;
+    margin: 80px 0px;
+}
+
+.left{
+    color: gold;
+    display:flex;
+    justify-content: left;
+    align-items: center;
+    height: 10vh;
+    margin: 50px 0px;
+
+    font-family: "Merienda", cursive;
+    font-optical-sizing: 100%;
+    font-weight: 300;
+    font-style: normal;
+
+
+}
+
+button{
+    color: black;
+    background-color: gold;
+    width: 150px;
+    height: 40px;
+    margin: 20px 400px;
+    
+    
+}
+
+a:hover {
+    color: black;
+    background-color: gold;
+    border-radius: 5px;
+    padding: 5px 10px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+body{
+    background-image: linear-gradient(rgba(4,9,30,0.7)),url(Home.jpg);
+    background-size: cover;
+    
+
+}
+
+.logo img{
+    width: 100px;
+    height: 50px;
+    position:absolute;
+    top: 10px;
+}
+
+.body{
+    background-color: black;
+}
+
+.top-left {
+            position: absolute;
+            top: 10px;
+            left: 10px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+ footer{
+            background-color: rgb (0,0,0,0.25);
+            color: gold;
+            bottom:0;
+            position:absolute;
+            text-align: center;
+            width: 100%;
+            height: 60px;
+        }
+
+hr{
+    border: 1px solid gold;
+    margin: 20px 0;
+}
+
+.search-section {
+  text-align: center;
+  margin: 20px;
+}
+
+#searchInput {
+  padding: 10px;
+  width: 250px;
+  border: 2px solid gold;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  background: gold;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: black;
+  color: gold;
+}
+
+.meal-card {
+  background: #222;
+  color: white;
+  padding: 15px;
+  margin: 15px auto;
+  border-radius: 8px;
+  max-width: 400px;
+}
+     
+
+    
+
+    
+    
+
+
